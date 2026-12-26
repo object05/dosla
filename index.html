@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DOSLA d.o.o. — Software Development Studio</title>
-<meta name="description" content="DOSLA d.o.o. is a small software studio in Maribor, Slovenia, building custom software, mobile apps, web tools, and task automation solutions. Maker of the coin.">
+<meta name="description" content="DOSLA d.o.o. is a small software studio in Maribor, Slovenia, building custom software, mobile apps, web tools, and task automation solutions. Maker of the coin, Pspsps and Neptle.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="DOSLA d.o.o.">
 <meta property="og:description" content="Software development studio in Maribor, Slovenia. Custom software, mobile apps, web development, task automation.">
@@ -196,6 +196,17 @@
     gap: 24px;
     align-items: flex-start;
   }
+  .project-card + .project-card{ margin-top: 16px; }
+  .project-icon{
+    flex: none;
+    width: 52px; height: 52px;
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .project-icon .solid{ fill: var(--fg); stroke: none; }
   .coin-visual{
     flex: none;
     width: 52px; height: 52px;
@@ -354,6 +365,28 @@
         <div class="project-links">
           <a href="./the-coin/terms-of-service.html">Terms of Service</a>
           <a href="./the-coin/privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <svg class="project-icon" viewBox="0 0 52 52" aria-hidden="true"><path d="M8 28 7 5l12 8q7-2 14 0l12-8-1 23q0 17-18 17T8 28Z"/><ellipse class="solid" cx="19" cy="27" rx="3" ry="4"/><ellipse class="solid" cx="33" cy="27" rx="3" ry="4"/></svg>
+      <div>
+        <h3>Pspsps</h3>
+        <span class="project-tag">web · daily puzzle game</span>
+        <p>Invisible cats, a dark room and three matches. Light a candle, read the shadows, and work out where the cats are. A new room every night.</p>
+        <div class="project-links">
+          <a href="https://pspsps.object05.com/">Play Pspsps</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <svg class="project-icon" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="13"/><path d="M14 21C3 28-1 35 3 37c5 3 18-2 29-9S51 13 48 10c-2-2-7-1-13 2"/></svg>
+      <div>
+        <h3>Neptle</h3>
+        <span class="project-tag">web · daily puzzle game</span>
+        <p>Three invisible planets bent a comet's path. Place your own three, launch, and compare the two paths. A new sky every day, six tries.</p>
+        <div class="project-links">
+          <a href="https://neptle.object05.com/">Play Neptle</a>
         </div>
       </div>
     </div>
